@@ -11,7 +11,6 @@ For each player, use the `/setup` command to assign their role and position. The
 
 If the *Drunk/Lunatic/Marionette* is in play, make sure to use their **fake** role in `/setup`.
 
-
 ### Option 2 - Script Setup
 
 Use the `/script` command to assign roles and positions randomly from a loaded script.
@@ -25,6 +24,9 @@ Each player will be sent a DM with their role. The seating positions will automa
 If a role which modifies numbers of roles is chosen, this will be handled automatically. e.g. *Baron* will add extra outsiders.
 
 If the *Sentinel* is on the script, it's effect will always happen.
+
+### Travellers
+Travellers can be added using `/setup`, regardless of whether it's a Script or Manual setup. Set the role as the traveller of choice and the position to the lowest free space.
 
 ## Grimoire
 If using the *Script Setup* option, the grimoire will appear automatically in the #storyteller channel and will display any role modifiers.
@@ -87,6 +89,7 @@ Before the start of a gaime, ensure that all players understand the commands the
 
 The commands are:
 - `/info [role_name]` - Get information about a role.
+- `/whisper [user] [message]` - Send a DM from BotC Bot to a player. Set BotC Bot as user to send to #general.
 - `/positions` - Display the current seating order.
 - `/showscript [script_name]` - Display the selected script, a link to the official script tool is provided.
 - `/knock [room]` - Knock on a room. The players in that room can choose to let them enter or not. **Players should never enter an occupied room without using `/knock`**.
